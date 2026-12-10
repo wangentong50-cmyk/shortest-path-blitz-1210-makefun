@@ -32,9 +32,7 @@ def main():
     if txt.endswith(b","):
         txt = txt[:-1]
     nums = make_scanner(_Ctx())("[" + txt.decode() + "]", 0)[0]
-    n = nums[0]
-    m = nums[1]
-    q = nums[2]
+    n, m, q = nums[:3]
     ans = [-1] * q
 
     if not m:
